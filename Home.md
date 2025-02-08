@@ -12,7 +12,7 @@ After the first successful login, Mirth Migrator will automatically open the con
 
 You will need to **specify a name**<img src="https://github.com/user-attachments/assets/6f641cc5-519f-43aa-92a0-0b315a6e8c19" height="18" id="1"> and (optionally) a description<img src="https://github.com/user-attachments/assets/f466b0af-1f7b-407f-88bf-3fafab1714c2" height="18" id="2"> **for each Mirth instance**. 
 
-Further, the **the name**<img src="https://github.com/user-attachments/assets/0d534137-9f2a-45a9-834a-f3a71ee8391d" height="18" id="3"> **and port**<img src="https://github.com/user-attachments/assets/2a3b82b4-f1ee-4e6e-8dbd-f7c3b8945fc1" height="18" id="4"> on which the **Mirth API** is accessible are required. _The default port is 8443._
+Further, the **the DNS name or IP**<img src="https://github.com/user-attachments/assets/0d534137-9f2a-45a9-834a-f3a71ee8391d" height="18" id="3"> **and port**<img src="https://github.com/user-attachments/assets/2a3b82b4-f1ee-4e6e-8dbd-f7c3b8945fc1" height="18" id="4"> on which the **Mirth API** is accessible are required. _The default port is 8443._
 
 You also need to **add a user account that exists on the Mirth instance** and will be used to access the API. To do this, **enter the username**<img src="https://github.com/user-attachments/assets/8c1427a0-fb7d-4e4e-9c48-c2474cb613b6" height="18" id="5"> **and password**<img src="https://github.com/user-attachments/assets/d0740670-8c59-45b4-bb07-042dabef9000" height="18" id="6"> of a Mirth user on that instance. _It may be useful to create a special user to be used for automated activities._ 
 
