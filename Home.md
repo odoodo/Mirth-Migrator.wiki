@@ -1,6 +1,6 @@
 <h2>Log into Mirth Migrator</h2>
 
-After opening <i>http://<b>&lt;MIRTH SERVER&gt;</b>:1339/mirthMigrator</i> (where **Mirth Server** is the Mirth instance running Mirth Migrator) the initial login dialog appears:
+After opening <i>http://<b><MIRTH SERVER></b>:1339/mirthMigrator</i> (where **Mirth Server** is the Mirth instance running Mirth Migrator) the initial login dialog appears:
 ![image](https://github.com/user-attachments/assets/a54073ae-4cba-402a-90ed-814e262e9519)
 
 There you enter the username and password of a user of the Mirth instance on which Mirth Migrator is installed.
@@ -46,7 +46,7 @@ The initial caching may take a moment. After that, depending on your choice, eit
 
 Below the general information, the components are listed. The **first column** contains the **name**<img src="https://github.com/user-attachments/assets/2a3b82b4-f1ee-4e6e-8dbd-f7c3b8945fc1" height="18" id="4"> of the component (channel or code template or function) or group (channel group or code template library). 
 
-The **second column** contains **information**<img src="https://github.com/user-attachments/assets/8c1427a0-fb7d-4e4e-9c48-c2474cb613b6" height="18" id="5"> about the component. This information is displayed by moving the mouse pointer over the <img src="https://github.com/user-attachments/assets/bfb640f3-3c63-4bec-a3ac-d3c1cdce01b8" id="info">button. _(the information is taken from the channel description or function javascript header)_
+The **second column** contains **information**<img src="https://github.com/user-attachments/assets/8c1427a0-fb7d-4e4e-9c48-c2474cb613b6" height="18" id="5"> about the component. This information is displayed by moving the mouse pointer over the <img src="https://github.com/user-attachments/assets/bfb640f3-3c63-4bec-a3ac-d3c1cdce01b8" id="info">-button. _(the information is taken from the channel description or function javascript header)_
 
 The **third column** shows the **last modification date**<img src="https://github.com/user-attachments/assets/539eff71-59a3-4977-b63f-8b44342cee2b" height="18" id="7"> of the component and the **last column**<img src="https://github.com/user-attachments/assets/65134c0e-84b4-4a1a-8d6b-1a1d395323ec" height="18" id="8"> shows it's **version**.
 
