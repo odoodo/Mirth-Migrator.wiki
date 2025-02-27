@@ -67,11 +67,33 @@ It is further possible that a **channel uses a function that is not defined** at
 It is possible that **a function was defined multiple times** in the same code template and/or in different code templates. As overloading like in Java does not work in JavaScript, this might result in adverse events:<br/>
 <img src="https://github.com/user-attachments/assets/209ced85-ff46-47b2-aabb-e5ff6dcab981" height="90">
 
-<h2>View Component Details</h2>
+<h2>Select Components</h2>
+A component can be selected by clicking on a row of the table representing a Mirth instance. When a component is clicked it is highlighted in yellow.
 <h3>Corresponding Component in other Mirth Instance</h3>
+If a second Mirth instance is shown and the selected component also exists on the other instance, it is highlighted in orange
+<h3>Multi-Select</h3>
+It is possible to select multiple components at once by using the usual multi-select keys <b>&lt;ALT&gt;</b>, respectively <b>&lt;SHIFT&gt;</b> when clicking on components.
+<h3>Key Navigation</h3>
+The <b>&lt;UP&gt;</b> and <b>&lt;DOWN&gt;</b> arrow-keys can be used to navigate between the components of a Mirth instance.<br/>
+If 2 Mirth instances are shown and the selected component exists on both Mirth instances, the <b>&lt;LEFT&gt;</b> and <b>&lt;RIGHT&gt;</b> arrow-keys can be used to navigate between the Mirth instances.
+
+<h2>View Component Details</h2>
+When a component is selected, its details are displayed below the Mirth instances. These details consist of attributes describing the component and the component's source code.
+
 <h3>Component Attributes</h3>
+What kind of Attributes are displayed partially depends on the selected component type (channels or code templates).
 <h4>Standard Attributes</h4>
+
 <h4>Description</h4>
+In general, the use of HTML is possible (and encouraged) for all description elements. The HTML used in the JavaScript-Doc header of functions is also displayed in the Mirth Administrator.
+<h5>For Channels:</h5>
+The content displayed is the same as the Description field on the Channel Summary tab.
+<h5>For code templates:</h5>
+If a JavaScript-Doc header was found for the function, the description may consist of 3 parts:
+<ul><li><b>Description</b><br/>What the function does in general</li>
+<li><b>Parameters</b><br/></li>
+<li><b>Return value</b><br/></li>
+</ul>
 <h4>Dependencies</h4>
 <h3>Component Source Code</h3>
 <h3></h3>
