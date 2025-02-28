@@ -87,12 +87,19 @@ What kind of Attributes are displayed partially depends on the selected componen
 <h4>Description</h4>
 In general, the use of HTML is possible (and encouraged) for all description elements. The HTML used in the JavaScript-Doc header of functions is also displayed in the Mirth Administrator.
 <h5>For Channels:</h5>
-The content displayed is the same as the Description field on the Channel Summary tab.
-<h5>For code templates:</h5>
-If a JavaScript-Doc header was found for the function, the description may consist of 3 parts:
-<ul><li><b>Description</b><br/>What the function does in general</li>
-<li><b>Parameters</b><br/></li>
-<li><b>Return value</b><br/></li>
+The content displayed is the same as the Description field on the Mirth Administrator's Channel Summary tab (but with HTML enabled).<br/>
+<img src="https://github.com/user-attachments/assets/7c517874-7e41-43d5-ad99-84ca4ec6728f" height="270" id="descriptionChannel"><br/>
+
+<h5>For functions and code templates:</h5>
+For each function definition found in a code template, a JavaScript-Doc header can be used and will be interpreted as it's description. Even code templates without a function can have a JavaScript-Doc header at the top.<br/>
+<img src="https://github.com/user-attachments/assets/efdd6e1a-8c2f-42d0-beea-d1dce3a7b02a" height="270" id="descriptionCodeTemplate"><br/>
+If a JavaScript-Doc header was found for the function or code template, the description may consist of up to 3 parts:
+<ul><li><b>Description</b> <img src="https://github.com/user-attachments/assets/6f641cc5-519f-43aa-92a0-0b315a6e8c19" height="18" id="1"><br/>
+What the function does in general</li>
+<li><b>Parameters</b> <img src="https://github.com/user-attachments/assets/f466b0af-1f7b-407f-88bf-3fafab1714c2" height="18" id="2"><br/>
+The description of each parameter of the function. Even if the function does not have a JavaScript-Doc header, its parameters are listed here.</li>
+<li><b>Return value</b> <img src="https://github.com/user-attachments/assets/0d534137-9f2a-45a9-834a-f3a71ee8391d" height="18" id="3"><br/>
+Specifies what a function returns when it is executed</li>
 </ul>
 <h4>Dependencies</h4>
 <h3>Component Source Code</h3>
