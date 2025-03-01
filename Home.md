@@ -1,6 +1,6 @@
 <h2>Log into Mirth Migrator</h2>
 
-After opening <i>http://<b><MIRTH SERVER></b>:1339/mirthMigrator</i> (where **Mirth Server** is the Mirth instance running Mirth Migrator) the initial login dialog appears:
+After opening <i>http://<b>&lt;MIRTH SERVER&gt;</b>:1339/mirthMigrator</i> (where **Mirth Server** is the Mirth instance running Mirth Migrator) the initial login dialog appears:
 ![image](https://github.com/user-attachments/assets/a54073ae-4cba-402a-90ed-814e262e9519)
 
 There you enter the username and password of a user of the Mirth instance on which Mirth Migrator is installed.
