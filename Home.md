@@ -82,15 +82,24 @@ When a component is selected, its details are displayed below the Mirth instance
 
 <h3>Component Attributes</h3>
 What kind of Attributes are displayed partially depends on the selected component type (channels or code templates).
-<h4>Standard Attributes</h4>
+<h4>For Channels:</h4>
 
-<h4>Description</h4>
+<h5>Description</h5>
 In general, the use of HTML is possible (and encouraged) for all description elements. The HTML used in the JavaScript-Doc header of functions is also displayed in the Mirth Administrator.
-<h5>For Channels:</h5>
+
 The content displayed is the same as the Description field on the Mirth Administrator's Channel Summary tab (but with HTML enabled).<br/>
 <img src="https://github.com/user-attachments/assets/7c517874-7e41-43d5-ad99-84ca4ec6728f" height="270" id="descriptionChannel"><br/>
 
-<h5>For functions and code templates:</h5>
+<h4>For functions and code templates:</h4>
+<h5>Function Name</h5>
+The name of the function followed by brackets. This attribute is only available for functions (not for code templates)<br/>
+<i><b>Example:</b> yourFunction()</i>
+<h5>Template Name</h5>
+The name of the code template. In case of a function its the name of the code template containing the function
+<h5>Type</h5>
+Always <b>Code Template</b>
+<h5>Description</h5>
+
 For each function definition found in a code template, a JavaScript-Doc header can be used and will be interpreted as it's description. Even code templates without a function can have a JavaScript-Doc header at the top.<br/>
 <img src="https://github.com/user-attachments/assets/efdd6e1a-8c2f-42d0-beea-d1dce3a7b02a" height="270" id="descriptionCodeTemplate"><br/>
 If a JavaScript-Doc header was found for the function or code template, the description may consist of up to 3 parts:
@@ -101,6 +110,12 @@ The description of each parameter of the function. Even if the function does not
 <li><b>Return value</b> <img src="https://github.com/user-attachments/assets/0d534137-9f2a-45a9-834a-f3a71ee8391d" height="18" id="3"><br/>
 Specifies what a function returns when it is executed</li>
 </ul>
+<h5>Version</h5>
+<h5>Last Change</h5>
+<h5>Id</h5>
+<h5>Referenced by channel</h5>
+<h5>Referenced by function</h5>
+
 <h4>Dependencies</h4>
 <h3>Component Source Code</h3>
 <h3></h3>
